@@ -1,45 +1,29 @@
 # Klent Paraiso
-
-**Data & Operations Specialist · Full-Stack Developer**  
-📍 Digos City, Philippines
-
-I build web apps and internal tools that turn messy operational data into something a team can actually use, from catalog trackers and reconciliation workflows to full-stack applications.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-klentparaiso.github.io-181717?style=flat-square&logo=github&logoColor=white)](https://klentparaiso.github.io/webportfolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Klent_Paraiso-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/klentparaiso)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:paraisoklent@gmail.com)
-
+ 
+E-commerce Operations Specialist · Automation & Full-Stack Developer  
+Digos City, Philippines
+ 
+I build web apps, mobile apps, and workflow automations, mostly for the e-commerce work I do every day.
+ 
+[klentparaiso.com](https://klentparaiso.com) · [LinkedIn](https://linkedin.com/in/klentparaiso) · [Email](mailto:paraisoklent@gmail.com)
+ 
 ---
-
-### What I work on
-
-- **Operations automation**: Python, SQL, and Google Apps Script workflows for e-commerce catalog operations at 100,000+ SKU scale
-- **Data & reporting**: reconciliation pipelines, trackers, and Power BI dashboards
-- **Full-stack web apps**: React and TypeScript frontends backed by FastAPI, Django, or Firebase
-
-### Tech stack
-
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-
-**Frontend & mobile**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
-**Backend & data**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
-![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
-
-**Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
+ 
+### Projects
+ 
+| Project | What it does | Built with |
+|---|---|---|
+| **TagMeIn+** | Mobile attendance app with geo-fenced, biometric check-in | Flutter, Supabase, PostgreSQL |
+| **Sari-sari Store App** | Sales, inventory, and credit tracking for a small store owner | React, Firebase |
+| **Locator Slip Management System** | Employee request and approval tracking, built at DICT | Django, Python, JavaScript |
+| **Inventory Automation** | Updates stock for 5,000+ SKUs from a supplier file | n8n, Python |
+ 
+Screenshots and details on [klentparaiso.com](https://klentparaiso.com).
+ 
+### Stack
+ 
+**Frontend:** React · Next.js · TypeScript · JavaScript · Flutter  
+**Backend:** Node.js · Django · FastAPI · Firebase · Supabase  
+**Data:** PostgreSQL · MySQL · SQL · Power BI  
+**Automation:** Python · n8n · Google Apps Script · AI agents
+ 
